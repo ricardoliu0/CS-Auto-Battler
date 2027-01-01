@@ -1,0 +1,543 @@
+[
+  {
+    "id": "midDoor",
+    "name": "中门烟",
+    "team": "T",
+    "zone": "中",
+    "type": "smoke",
+    "phase": "开局",
+    "origin": "匪家",
+    "target": [
+      466,
+      322
+    ],
+    "radius": 36,
+    "duration": 15,
+    "purpose": "隔断沙地经中门的直架，掩护中路移动",
+    "source": "用户清单"
+  },
+  {
+    "id": "xbox",
+    "name": "Xbox 烟（A 小中门烟）",
+    "team": "T",
+    "zone": "中",
+    "type": "smoke",
+    "phase": "开局或进攻 A 小",
+    "origin": "匪家出生点",
+    "target": [
+      470,
+      406
+    ],
+    "radius": 36,
+    "duration": 16,
+    "purpose": "遮住沙地向 Xbox 和小道入口的枪线",
+    "source": "用户清单"
+  },
+  {
+    "id": "longCover",
+    "name": "匪家出 A 门掩护烟",
+    "team": "T",
+    "zone": "A",
+    "type": "smoke",
+    "phase": "出 A 门前",
+    "origin": "匪家东侧",
+    "target": [
+      819,
+      512
+    ],
+    "radius": 35,
+    "duration": 15,
+    "purpose": "遮住 A 大拐角的直架，掩护出门",
+    "source": "用户清单"
+  },
+  {
+    "id": "cross",
+    "name": "A 大过点烟",
+    "team": "T",
+    "zone": "A",
+    "type": "smoke",
+    "phase": "出 A 门后或上平台",
+    "origin": "A 门至 A 大",
+    "target": [
+      796,
+      230
+    ],
+    "radius": 46,
+    "duration": 15,
+    "purpose": "遮住警家方向，掩护过点",
+    "source": "用户清单"
+  },
+  {
+    "id": "car",
+    "name": "蓝车火",
+    "team": "T",
+    "zone": "A",
+    "type": "fire",
+    "phase": "出 A 门并检查大坑后",
+    "origin": "A 门至 A 大",
+    "target": [
+      942,
+      272
+    ],
+    "radius": 34,
+    "duration": 7,
+    "purpose": "逼退蓝车附近守军",
+    "source": "用户清单"
+  },
+  {
+    "id": "siteA",
+    "name": "A 包点火",
+    "team": "T",
+    "zone": "A",
+    "type": "fire",
+    "phase": "清蓝车后上平台",
+    "origin": "A 大",
+    "target": [
+      776,
+      149
+    ],
+    "radius": 33,
+    "duration": 7,
+    "purpose": "清理包点靠电梯侧的防守位置",
+    "source": "用户清单"
+  },
+  {
+    "id": "garden",
+    "name": "后花园 B 门烟（满封）",
+    "team": "T",
+    "zone": "B",
+    "type": "smoke",
+    "phase": "进攻 B 或佯攻",
+    "origin": "匪家后花园",
+    "target": [
+      257,
+      230
+    ],
+    "radius": 37,
+    "duration": 15,
+    "purpose": "封 B 门到 B 通的直架，也可配合假打",
+    "source": "用户清单"
+  },
+  {
+    "id": "exitB",
+    "name": "B 通过点烟",
+    "team": "T",
+    "zone": "B",
+    "type": "smoke",
+    "phase": "出洞前",
+    "origin": "B 通内",
+    "target": [
+      166,
+      261
+    ],
+    "radius": 31,
+    "duration": 15,
+    "purpose": "隔开车位方向，保留靠左出洞路线",
+    "source": "用户清单"
+  },
+  {
+    "id": "short",
+    "name": "A 小过点烟",
+    "team": "T",
+    "zone": "A",
+    "type": "smoke",
+    "phase": "出 A 小口前",
+    "origin": "A 小",
+    "target": [
+      737,
+      179
+    ],
+    "radius": 35,
+    "duration": 15,
+    "purpose": "隔开平台侧枪线",
+    "source": "用户清单"
+  },
+  {
+    "id": "bridge",
+    "name": "警家烟（中路封警家）",
+    "team": "T",
+    "zone": "中",
+    "type": "smoke",
+    "phase": "进攻 A 小或转点",
+    "origin": "中路暗道出口",
+    "target": [
+      562,
+      232
+    ],
+    "radius": 39,
+    "duration": 15,
+    "purpose": "切断警家桥下视线，干扰回防",
+    "source": "用户清单"
+  },
+  {
+    "id": "ctDoorB",
+    "name": "控 B 门烟",
+    "team": "CT",
+    "zone": "B",
+    "type": "smoke",
+    "phase": "开局",
+    "origin": "警家沙地悍马附近",
+    "target": [
+      266,
+      234
+    ],
+    "radius": 33,
+    "duration": 15,
+    "purpose": "限制中路夹 B 的枪线，洞口快攻另用烟火",
+    "source": "用户清单"
+  },
+  {
+    "id": "ctLong",
+    "name": "A 门快速烟",
+    "team": "CT",
+    "zone": "A",
+    "type": "smoke",
+    "phase": "开局",
+    "origin": "警家附近",
+    "target": [
+      707,
+      549
+    ],
+    "radius": 36,
+    "duration": 15,
+    "purpose": "延缓出 A 门，配合前顶",
+    "source": "用户清单"
+  },
+  {
+    "id": "ctFlashA",
+    "name": "A 大闪",
+    "team": "CT",
+    "zone": "A",
+    "type": "flash",
+    "phase": "防守 A 大",
+    "origin": "警家往 A 大",
+    "target": [
+      740,
+      538
+    ],
+    "radius": 145,
+    "duration": 0.6,
+    "purpose": "反清门外或拖延进攻",
+    "source": "用户清单"
+  },
+  {
+    "id": "ctShort",
+    "name": "A 小反清闪",
+    "team": "CT",
+    "zone": "A",
+    "type": "flash",
+    "phase": "防守 A 小",
+    "origin": "A 小附近",
+    "target": [
+      639,
+      338
+    ],
+    "radius": 136,
+    "duration": 0.6,
+    "purpose": "配合队友反清小道",
+    "source": "用户清单"
+  },
+  {
+    "id": "longFlash",
+    "name": "A 门闪（瞬爆）",
+    "team": "T",
+    "zone": "A",
+    "type": "flash",
+    "phase": "出门前",
+    "origin": "A 门外车位",
+    "target": [
+      786,
+      518
+    ],
+    "radius": 160,
+    "duration": 0.6,
+    "purpose": "掩护首名突破手出门",
+    "source": "用户清单"
+  },
+  {
+    "id": "shortFlash",
+    "name": "小道闪",
+    "team": "T",
+    "zone": "A",
+    "type": "flash",
+    "phase": "出 A 小前",
+    "origin": "A 小",
+    "target": [
+      648,
+      251
+    ],
+    "radius": 139,
+    "duration": 0.6,
+    "purpose": "闪后拉出，排查近点",
+    "source": "用户清单"
+  },
+  {
+    "id": "doorB",
+    "name": "B 门烟",
+    "team": "T",
+    "zone": "B",
+    "type": "smoke",
+    "phase": "出洞前",
+    "origin": "B 二层或 B 通",
+    "target": [
+      252,
+      230
+    ],
+    "radius": 34,
+    "duration": 15,
+    "purpose": "切断沙地和 B 门支援",
+    "source": "补充与原有"
+  },
+  {
+    "id": "window",
+    "name": "B 窗烟",
+    "team": "T",
+    "zone": "B",
+    "type": "smoke",
+    "phase": "多人集结",
+    "origin": "B 二层或 B 通",
+    "target": [
+      251,
+      121
+    ],
+    "radius": 33,
+    "duration": 15,
+    "purpose": "隔断窗口回防枪线",
+    "source": "补充与原有"
+  },
+  {
+    "id": "entry",
+    "name": "B 洞突破闪",
+    "team": "T",
+    "zone": "B",
+    "type": "flash",
+    "phase": "突破前",
+    "origin": "B 二层或 B 通",
+    "target": [
+      117,
+      237
+    ],
+    "radius": 172,
+    "duration": 0.6,
+    "purpose": "压制正箱和后场，掩护首轮突破",
+    "source": "补充与原有"
+  },
+  {
+    "id": "deep",
+    "name": "B 后平台火",
+    "team": "T",
+    "zone": "B",
+    "type": "fire",
+    "phase": "出洞交火",
+    "origin": "B 通前段",
+    "target": [
+      110,
+      91
+    ],
+    "radius": 35,
+    "duration": 7,
+    "purpose": "迫使后平台架枪者离开",
+    "source": "补充与原有"
+  },
+  {
+    "id": "boxB",
+    "name": "B 正箱火",
+    "team": "T",
+    "zone": "B",
+    "type": "fire",
+    "phase": "清近点",
+    "origin": "B 通前段",
+    "target": [
+      113,
+      151
+    ],
+    "radius": 34,
+    "duration": 7,
+    "purpose": "清正箱及侧面站位",
+    "source": "补充与原有"
+  },
+  {
+    "id": "carB",
+    "name": "B 车位火",
+    "team": "T",
+    "zone": "B",
+    "type": "fire",
+    "phase": "突破洞口",
+    "origin": "B 通",
+    "target": [
+      198,
+      287
+    ],
+    "radius": 29,
+    "duration": 7,
+    "purpose": "排查车位死角",
+    "source": "补充与原有"
+  },
+  {
+    "id": "secondB",
+    "name": "B 二次进点闪",
+    "team": "T",
+    "zone": "B",
+    "type": "flash",
+    "phase": "受阻补闪",
+    "origin": "B 通后排",
+    "target": [
+      155,
+      183
+    ],
+    "radius": 150,
+    "duration": 0.6,
+    "purpose": "第一波受阻后掩护补枪",
+    "source": "补充与原有"
+  },
+  {
+    "id": "holdB",
+    "name": "B 门守包火",
+    "team": "T",
+    "zone": "B",
+    "type": "fire",
+    "phase": "守包",
+    "origin": "B 包点附近",
+    "target": [
+      265,
+      234
+    ],
+    "radius": 30,
+    "duration": 7,
+    "purpose": "有回防迹象时拖延入口",
+    "source": "补充与原有"
+  },
+  {
+    "id": "rushFire",
+    "name": "防 B 快攻火",
+    "team": "CT",
+    "zone": "B",
+    "type": "fire",
+    "phase": "开局",
+    "origin": "沙地至 B 门",
+    "target": [
+      110,
+      332
+    ],
+    "radius": 23,
+    "duration": 6,
+    "purpose": "延缓 B 洞快攻",
+    "source": "补充与原有"
+  },
+  {
+    "id": "tunnelSmoke",
+    "name": "B 洞口续烟",
+    "team": "CT",
+    "zone": "B",
+    "type": "smoke",
+    "phase": "洞口火结束或接敌",
+    "origin": "B 区",
+    "target": [
+      110,
+      323
+    ],
+    "radius": 30,
+    "duration": 15,
+    "purpose": "有进攻信息时暂时封洞口",
+    "source": "补充与原有"
+  },
+  {
+    "id": "counter",
+    "name": "B 洞反清闪",
+    "team": "CT",
+    "zone": "B",
+    "type": "flash",
+    "phase": "防守接敌",
+    "origin": "B 区",
+    "target": [
+      116,
+      337
+    ],
+    "radius": 139,
+    "duration": 0.6,
+    "purpose": "掩护队友反清或撤退",
+    "source": "补充与原有"
+  },
+  {
+    "id": "retakeB",
+    "name": "B 门回防闪",
+    "team": "CT",
+    "zone": "B",
+    "type": "flash",
+    "phase": "回防 B",
+    "origin": "沙地或 B 门外",
+    "target": [
+      193,
+      172
+    ],
+    "radius": 155,
+    "duration": 0.6,
+    "purpose": "配合 B 门和窗口同步进点",
+    "source": "补充与原有"
+  },
+  {
+    "id": "isolate",
+    "name": "回防 B 洞隔断烟",
+    "team": "CT",
+    "zone": "B",
+    "type": "smoke",
+    "phase": "回防 B",
+    "origin": "沙地或 B 门外",
+    "target": [
+      116,
+      305
+    ],
+    "radius": 32,
+    "duration": 15,
+    "purpose": "隔开洞内守包队员",
+    "source": "补充与原有"
+  },
+  {
+    "id": "retakeA",
+    "name": "A 平台回防闪",
+    "team": "CT",
+    "zone": "A",
+    "type": "flash",
+    "phase": "回防 A",
+    "origin": "警家或 A 小",
+    "target": [
+      795,
+      149
+    ],
+    "radius": 150,
+    "duration": 0.6,
+    "purpose": "掩护回防人员上平台",
+    "source": "补充与原有"
+  },
+  {
+    "id": "fake",
+    "name": "A 大佯攻闪",
+    "team": "T",
+    "zone": "A",
+    "type": "flash",
+    "phase": "佯 A 转 B",
+    "origin": "A 门附近",
+    "target": [
+      800,
+      524
+    ],
+    "radius": 165,
+    "duration": 0.6,
+    "purpose": "拖住 A 大防守队员",
+    "source": "补充与原有"
+  },
+  {
+    "id": "rescue",
+    "name": "救包烟",
+    "team": "T",
+    "zone": "通用",
+    "type": "smoke",
+    "phase": "掉包后",
+    "origin": "救包路线附近",
+    "target": null,
+    "radius": 36,
+    "duration": 15,
+    "purpose": "动态选择需要隔断的枪线",
+    "source": "补充与原有"
+  }
+]
